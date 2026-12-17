@@ -30,7 +30,7 @@
 | 言語 | TypeScript | 型安全性の確保 |
 | スタイリング | Tailwind CSS | ユーティリティファースト |
 | ホスティング | Vercel | Next.jsとの親和性、無料プランで開始 |
-| ドメイン | virtual-hanabi.com | 後日取得・Vercel連携 |
+| ドメイン | virtual-hanabi.com | 取得・Vercel連携済み |
 | 問い合わせ | Google Form 埋め込み | 後日作成、準備完了までメールリンクで代替 |
 | アニメーション | Framer Motion（検討） | スクロールアニメーション等 |
 
@@ -298,7 +298,7 @@
 | T1 | Google Form作成 → 埋め込み | 未着手 | ユーザー |
 | T2 | ロゴ作成 → 差し替え | 未着手 | ユーザー |
 | T3 | 鞆の浦・あしだ川・宮島の画像素材 | 未提供 | ユーザー |
-| T4 | ドメイン(virtual-hanabi.com)取得 | 未着手 | ユーザー |
+| T4 | ドメイン(virtual-hanabi.com)取得 | 完了 | ユーザー |
 | T5 | Vercelプロジェクト作成・デプロイ | 未着手 | 開発時 |
 | T6 | ヒーロー用動画素材 | 未提供 | ユーザー |
 | T7 | OGP画像作成 | 未着手 | 後日 |

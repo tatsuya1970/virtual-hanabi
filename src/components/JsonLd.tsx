@@ -106,7 +106,7 @@ export default function JsonLd({ locale }: { locale: Locale }) {
       url: dict.organizer.websiteUrl,
     },
     subEvent: dict.schedule.items
-      .filter((item) => item.status === "upcoming" && item.clusterUrl)
+      .filter((item) => item.status === "upcoming" && item.joinUrl)
       .map((item) => ({
         "@type": "Event",
         name: item.name,
@@ -115,7 +115,7 @@ export default function JsonLd({ locale }: { locale: Locale }) {
         eventStatus: "https://schema.org/EventScheduled",
         location: {
           "@type": "VirtualLocation",
-          url: item.clusterUrl,
+          url: item.joinUrl,
         },
         organizer: {
           "@type": "Organization",

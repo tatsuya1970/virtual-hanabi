@@ -80,14 +80,14 @@ const scheduleEn: ScheduleItem[] = [
     date: "Sat, May 30, 2026",
     dateObj: new Date("2026-05-30"),
     status: "finished",
-    clusterUrl: null,
+    joinUrl: null,
   },
   {
     name: "Virtual Kure Fireworks Festival",
     date: "Sat, Jul 18, 2026",
     dateObj: new Date("2026-07-18"),
     status: "finished",
-    clusterUrl: null,
+    joinUrl: null,
     edition: 5,
   },
   {
@@ -95,14 +95,21 @@ const scheduleEn: ScheduleItem[] = [
     date: "Sat, Jul 25, 2026",
     dateObj: new Date("2026-07-25"),
     status: "finished",
-    clusterUrl: null,
+    joinUrl: null,
   },
   {
     name: "Virtual Ashidagawa Fireworks Festival",
     date: "Sat, Aug 15, 2026",
     dateObj: new Date("2026-08-15"),
     status: "finished",
-    clusterUrl: null,
+    joinUrl: null,
+  },
+  {
+    name: "Virtual Kure Fireworks Festival (Toshi Verse)",
+    date: "Sat, Dec 19, 2026, 21:00–21:30 JST · In your browser (no app needed)",
+    dateObj: new Date("2026-12-19"),
+    status: "upcoming",
+    joinUrl: "https://toshi-verse.com/kure/",
   },
 ];
 
@@ -154,12 +161,12 @@ export const en: Dictionary = {
   service: {
     title: "What is a Virtual Fireworks Festival?",
     paragraphs: [
-      "We recreate local landscapes in cluster's metaverse spaces and launch fireworks above them. Join from a PC, smartphone, or VR headset and enjoy a fireworks festival from home.",
+      "We recreate local landscapes in metaverse spaces such as cluster and launch fireworks above them. Join from a PC, smartphone, or VR headset and enjoy a fireworks festival from home.",
       "Using 3D city model data from PLATEAU by Japan's Ministry of Land, Infrastructure, Transport and Tourism, terrain and buildings are reproduced as they appear on site. Enjoy fireworks in a vast world that includes entire downtown areas, with a real sense of wind and open space.",
       "This is not just a video stream. Stand on the deck of the battleship Yamato, ride a streetcar, and enjoy experiences unique to each location.",
     ],
     platforms:
-      "Supported platform: cluster (PC / iOS / Android / Meta Quest)\nA browser-based web version is also available — no app required.",
+      "Supported platforms: cluster and others (PC / iOS / Android / Meta Quest)\nA browser-based web version is also available — no app required.",
     imageAlt: "Screenshot of a virtual fireworks festival",
   },
   trackRecord: {
@@ -242,12 +249,12 @@ export const en: Dictionary = {
       {
         question: "What is a Virtual Fireworks Festival?",
         answer:
-          "It is an event where local landscapes are recreated in cluster's metaverse spaces and fireworks are launched above them. You can join from a PC, smartphone, or VR headset and walk around the venue — not just watch a video stream.",
+          "It is an event where local landscapes are recreated in metaverse spaces such as cluster and fireworks are launched above them. You can join from a PC, smartphone, or VR headset and walk around the venue — not just watch a video stream.",
       },
       {
         question: "How do I participate?",
         answer:
-          "Open the cluster event URL from the schedule page and enter via the cluster app (PC / iOS / Android / Meta Quest). After creating a free account, you can join at no cost.",
+          "Open each event's URL — on cluster or another platform — from the schedule page and enter. For events held on cluster, create a free account in the cluster app (PC / iOS / Android / Meta Quest) and join at no cost.",
       },
       {
         question: "How much does it cost to host an event?",

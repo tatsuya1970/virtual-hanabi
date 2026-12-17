@@ -34,9 +34,9 @@ function ScheduleRow({ item, dict }: { item: ScheduleItem; dict: Dictionary }) {
             ) : daysLeft !== null ? (
               <span className="text-gray-400 text-sm">{formatDaysLeft(dict.locale, daysLeft)}</span>
             ) : null}
-            {item.clusterUrl && (
+            {item.joinUrl && (
               <a
-                href={item.clusterUrl}
+                href={item.joinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-4 py-1.5 border border-gold-400 text-gold-400 text-sm rounded hover:bg-gold-400 hover:text-night-900 transition-colors"

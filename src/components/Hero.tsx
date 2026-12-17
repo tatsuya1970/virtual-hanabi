@@ -62,9 +62,9 @@ function NextEventBanner({ item, dict }: { item: ScheduleItem; dict: Dictionary 
         ) : daysLeft !== null ? (
           <span className="text-gray-300 text-sm">{formatDaysLeft(dict.locale, daysLeft)}</span>
         ) : null}
-        {item.clusterUrl && (
+        {item.joinUrl && (
           <a
-            href={item.clusterUrl}
+            href={item.joinUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="px-5 py-2 bg-gold-400 text-night-900 text-sm font-bold rounded hover:bg-gold-300 transition-colors"

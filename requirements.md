@@ -31,7 +31,7 @@
 | 言語 | TypeScript |
 | スタイリング | Tailwind CSS |
 | ホスティング | Vercel |
-| ドメイン | virtual-hanabi.com（後日取得・連携） |
+| ドメイン | virtual-hanabi.com（取得・Vercel連携済み） |
 
 ### 2.2 対応環境
 - PC（Chrome, Safari, Firefox, Edge 最新版）
@@ -275,7 +275,7 @@
 | Google Form作成・埋め込み | 未着手 | 完成まではメールリンクで代替 |
 | ロゴ作成・差し替え | 未着手 | 初期はテキストロゴ |
 | 鞆の浦・あしだ川・宮島の画像素材追加 | 未着手 | プレースホルダーで仮対応 |
-| ドメイン(virtual-hanabi.com)取得 | 未着手 | Vercel連携 |
+| ドメイン(virtual-hanabi.com)取得 | 完了 | Vercel連携済み |
 | ヒーロー用動画素材の配置 | 未着手 | 初期は静止画で代替可 |
 | キャッチコピーの決定 | 未着手 | 仮テキストで実装 |
 
